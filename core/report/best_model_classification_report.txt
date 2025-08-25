@@ -1,0 +1,12 @@
+--- Best Model Classification Report ---
+
+              precision    recall  f1-score   support
+
+        DEIR       0.98      1.00      0.99       760
+         DEB       0.99      0.99      0.99       759
+      NORMAL       1.00      1.00      1.00      1008
+        DEOR       0.99      0.99      0.99      1524
+
+    accuracy                           0.99      4051
+   macro avg       0.99      0.99      0.99      4051
+weighted avg       0.99      0.99      0.99      4051
